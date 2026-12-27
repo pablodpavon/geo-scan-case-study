@@ -14,13 +14,13 @@ Own product, sold together with [NexYn](https://nexyn-ai.com/), open to the publ
 
 ![How one scan works](images/how-it-works.jpg)
 
-*Diagram from October 2026: it shows the product as it was during the closed beta. The steps below are current. Free results are now automatic, and no person checks them before they are shown.*
+*Diagram from October 2026: it shows the product as it was during the closed beta. The steps below are current. Free results are now automatic, in about two minutes.*
 
 1. **Crawl the site.** 62 automated checks in the free scan: AI bot access, structured data, content in the HTML, entity consistency.
 2. **Build the questions.** The scan detects the business type and writes the questions a real customer would ask, with the city for a local business.
 3. **Ask the AI engines.** The questions go to the engines by API: ChatGPT, Perplexity, Claude and Google AI Overviews, configured per market.
 4. **Classify and explain.** Is the business mentioned, cited or missing, and who shows up instead. A single answer is never presented as a score.
-5. **Human control.** Every scan also sends me a control email, so I can check a result afterwards. The free result itself is automatic: no person checks it before it is shown.
+5. **Human control.** Every scan also sends me a control email, so I can check any result. The free result is automatic and takes about two minutes.
 
 ![Example result, fictional cafe](images/result-example.jpg)
 
@@ -34,7 +34,7 @@ The code (Python, FastAPI, SQLite, on a Hetzner server behind Cloudflare) was wr
 
 - About 3,800 automated tests (2,684 pipeline, 1,184 web app, as of 1 Nov 2026), run on two Python versions before every deploy.
 - Backup before every deploy, then a file-by-file checksum comparison between my machine and the server.
-- Native review of languages. Four interface languages: English and Spanish complete; Hebrew went live in Israel on 4 Dec 2026, and a native speaker is still checking the live text; German is still partly hidden.
+- Native review of languages. Four interface languages: English and Spanish complete; Hebrew live in Israel since 4 Dec 2026, with a native speaker reviewing the text; German in progress.
 - Anti-abuse limits, email verification and a bot check on the form, because every scan calls paid APIs.
 
 ## What I learned
