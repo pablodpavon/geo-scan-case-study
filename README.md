@@ -17,7 +17,7 @@ Own product, sold together with [NexYn](https://nexyn-ai.com/), open to the publ
 *Diagram from October 2026: it shows the product as it was during the closed beta. The steps below are current. Free results are now automatic, in about two minutes.*
 
 1. **Crawl the site.** 62 automated checks in the free scan: AI bot access, structured data, content in the HTML, entity consistency.
-2. **Build the questions.** The scan detects the business type and writes the questions a real customer would ask, with the city for a local business.
+2. **Build the questions.** The owner says what the business sells, and the scan writes the questions a real customer would ask, with the city for a local business.
 3. **Ask the AI engines.** The questions go to the engines by API: ChatGPT, Perplexity, Claude and Google AI Overviews, configured per market.
 4. **Classify and explain.** Is the business mentioned, cited or missing, and who shows up instead. A single answer is never presented as a score.
 5. **Human control.** Every scan also sends me a control email, so I can check any result. The free result is automatic and takes about two minutes.
