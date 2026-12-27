@@ -1,6 +1,6 @@
 # SearchedBy (formerly GEO Scan): an AI product taken to production in about ten days
 
-Own product, open to the public since October 2026 · **[searchedby.com](https://searchedby.com)** · [Case page on pablodpavon.com](https://pablodpavon.com/proyectos/geo-scan.html) · Engineering notes: [searchedby-engineering](https://github.com/pablodpavon/searchedby-engineering)
+Own product, sold together with NexYn, open to the public since October 2026 · **[searchedby.com](https://searchedby.com)** · [Case page on pablodpavon.com](https://pablodpavon.com/proyectos/geo-scan.html) · Engineering notes: [searchedby-engineering](https://github.com/pablodpavon/searchedby-engineering)
 
 ![Landing page during the invite-only beta](images/landing.jpg)
 
@@ -14,7 +14,7 @@ Own product, open to the public since October 2026 · **[searchedby.com](https:/
 
 ![How one scan works](images/how-it-works.jpg)
 
-*Diagram from October 2026, during the closed beta. Step 5 is out of date: free results are automatic, and no person checks them before they are shown.*
+*Diagram from October 2026: it shows the product as it was during the closed beta. The text below is current. Free results are now automatic, and no person checks them before they are shown.*
 
 1. **Crawl the site.** 62 automated checks in the free scan: AI bot access, structured data, content in the HTML, entity consistency.
 2. **Build the questions.** The scan detects the business type and writes the questions a real customer would ask, with the city for a local business.
